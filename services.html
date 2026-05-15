@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ТОВ Швейна фабрика "Українка" | Послуги</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="img/logotip.png" alt="Логотип Українка" class="brand-logo">Швейна фабрика "Українка"</a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <a href="index.html">Головна</a>
+        <a href="services.html" class="active">Послуги</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">Про нас</a>
+        <a href="contacts.html">Контакти</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-btn" onclick="showCartModal()" title="Кошик">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-count">0</span>
+        </button>
+        <a class="nav-cta" href="contacts.html">Замовити дзвінок</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero light-hero" style="background-image: url('https://images.unsplash.com/photo-1517502166878-35c93a0072bb?auto=format&fit=crop&w=1400&q=80');">
+      <div class="hero-overlay soft-overlay"></div>
+      <div class="container hero-content">
+        <div class="page-title-card">
+          <img src="img/logotip.png" alt="Сторінка Послуги" class="page-title-photo">
+          <div>
+            <p class="breadcrumb"><a href="index.html">Головна</a> / Послуги</p>
+            <h2>Послуги</h2>
+          </div>
+        </div>
+        <p class="eyebrow">Повний цикл виробництва</p>
+        <h1>Від ескізу до шва: сучасні послуги для корпоративного одягу</h1>
+        <p>Ми забезпечуємо повний технологічний ланцюг — дизайн, кроїльню, швейний цех, контроль якості та комплектацію професійним взуттям.</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Етапи роботи</p>
+          <h2>Якісний процес виробництва для B2B замовників</h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-card" data-animate="fade-in-up">
+            <h3>1. Консультація</h3>
+            <p>Збір побажань замовника, підбір тканин та створення технічного завдання для корпоративного комплекту.</p>
+          </article>
+          <article class="process-card" data-animate="fade-in-up">
+            <h3>2. Дизайн та прототипи</h3>
+            <p>Розробка ескізів, технічних креслень та прототипів для спецодягу з брендовими елементами.</p>
+          </article>
+          <article class="process-card" data-animate="fade-in-up">
+            <h3>3. Виготовлення партії</h3>
+            <p>Крупносерійне пошиття курток, комбінезонів, футболок, кепок та аксесуарів з чітким дотриманням стандартів.</p>
+          </article>
+          <article class="process-card" data-animate="fade-in-up">
+            <h3>4. Контроль якості</h3>
+            <p>Перевірка швів, розмірів, кольору та упаковки перед передачею замовлення клієнту.</p>
+          </article>
+          <article class="process-card" data-animate="fade-in-up">
+            <h3>5. Взуттєве рішення</h3>
+            <p>Підбір безпечного робочого взуття від перевірених постачальників за вашим запитом.</p>
+          </article>
+          <article class="process-card" data-animate="fade-in-up">
+            <h3>6. Логістика та підтримка</h3>
+            <p>Комплектація замовлення, пакування та доставка готового виробу до вашого підприємства.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Брендування та персоналізація</p>
+          <h2>Методи нанесення логотипу на одяг</h2>
+          <p>Виберіть оптимальний спосіб нанесення логотипу вашої компанії на корпоративний одяг. Кожен метод має свої переваги та вартість.</p>
+        </div>
+        <div class="branding-cards">
+          <article class="branding-card" data-animate="fade-in-up">
+            <div class="branding-icon">🧵</div>
+            <h3>Вишивка логотипу</h3>
+            <p>Нанесення логотипу підприємства методом вишивки за бажанням замовника.</p>
+            <div class="branding-details">
+              <p><strong>Переваги:</strong></p>
+              <ul>
+                <li>Максимальна довговічність</li>
+                <li>Професійний та солідний вигляд</li>
+                <li>Логотип залишатиметься яскравим навіть після багатьох прань</li>
+                <li>Підходить для логотипів з простими формами</li>
+              </ul>
+              <p class="price-tag"><strong>Вартість:</strong> від <strong>50 грн</strong> за позицію (залежно від складності дизайну)</p>
+            </div>
+          </article>
+
+          <article class="branding-card" data-animate="fade-in-up">
+            <div class="branding-icon">🎨</div>
+            <h3>Прямий друк на тканині</h3>
+            <p>Альтернатива вишивці - прямий друк вашого логотипу на одяг.</p>
+            <div class="branding-details">
+              <p><strong>Переваги:</strong></p>
+              <ul>
+                <li>Ідеально для багатокольорових дизайнів</li>
+                <li>Забезпечує яскраві барви та детальну якість</li>
+                <li>Гладка поверхня, зручна у носінні</li>
+                <li>Відмінний вибір для складних логотипів</li>
+              </ul>
+              <p class="price-tag"><strong>Вартість:</strong> від <strong>80 грн</strong> за позицію (залежно від розміру та кількості кольорів)</p>
+            </div>
+          </article>
+
+          <article class="branding-card" data-animate="fade-in-up">
+            <div class="branding-icon">🏷️</div>
+            <h3>Нашивки та патчі</h3>
+            <p>Нашивка вашого логотипу на полотні або гумі.</p>
+            <div class="branding-details">
+              <p><strong>Переваги:</strong></p>
+              <ul>
+                <li>Дорогий та стильний варіант брендування</li>
+                <li>Часто використовується для премиум-línеїк одягу</li>
+                <li>Легко знімаються та переносяться</li>
+                <li>Довговічність та надійність</li>
+              </ul>
+              <p class="price-tag"><strong>Вартість:</strong> від <strong>100 грн</strong> за позицію</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="branding-note" data-animate="fade-in-up">
+          <div class="note-box">
+            <h4>💡 Порада</h4>
+            <p><strong>Не знаєте який метод вибрати?</strong> Кожен з них має переваги в залежності від:</p>
+            <ul>
+              <li><strong>Складності логотипу:</strong> просто лого → вишивка, складне з багатьма кольорами → друк</li>
+              <li><strong>Кількості предметів:</strong> більша партія → дешевше за одиницю</li>
+              <li><strong>Типу тканини:</strong> щільні тканини → вишивка, тонкі → друк</li>
+              <li><strong>Бюджету:</strong> економно → друк, преміум → нашивки</li>
+            </ul>
+            <p style="margin-top: 1rem;"><strong>Наші спеціалісти допоможуть вам вибрати оптимальний варіант!</strong> <a href="contacts.html">Зв'яжіться з нами</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block light-block">
+      <div class="container service-cta" data-animate="fade-in-up">
+        <div class="service-cta-card">
+          <p class="eyebrow">Готові працювати з вашим бізнесом</p>
+          <h2>Подайте заявку зараз, і ми підготуємо комерційну пропозицію за вашим технічним завданням</h2>
+          <p>Маєте питання щодо тканини, кольору чи брендингу? Заповніть заявку та отримайте індивідуальний прорахунок.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="contacts.html">Подати заявку</a>
+            <a class="btn btn-secondary" href="catalog.html">Переглянути каталог</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block light-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Наші можливості</p>
+          <h2>Що ми пропонуємо українським та міжнародним клієнтам</h2>
+        </div>
+        <div class="service-cards">
+          <article class="service-card" data-animate="fade-in-up">
+            <h3>Масове виробництво</h3>
+            <p>Крупносерійні замовлення з високою швидкістю та стабільною якістю для великих клієнтів.</p>
+          </article>
+          <article class="service-card" data-animate="fade-in-up">
+            <h3>Брендові комплекти</h3>
+            <p>Єдиний стиль одягу, кепок та взуття для корпоративних команд та промоакцій.</p>
+          </article>
+          <article class="service-card" data-animate="fade-in-up">
+            <h3>Персоналізація</h3>
+            <p>Нанесення логотипів, вишивка, кольорові вставки та додаткові захисні елементи.</p>
+          </article>
+          <article class="service-card" data-animate="fade-in-up">
+            <h3>Сервіс постачання</h3>
+            <p>Робоче взуття під замовлення у комплекті з одягом для повноцінного робочого набору.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>ТОВ Швейна фабрика "Українка"</h3>
+        <p>Сучасне виробництво корпоративного спецодягу з повним циклом, розташоване в Кременчуці.</p>
+      </div>
+      <div>
+        <h4>Швидкі посилання</h4>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакти</a>
+      </div>
+      <div>
+        <h4>Контакти</h4>
+        <p>Кременчук, Україна</p>
+        <p><a href="tel:+380503082820">+38 050 308 2820</a></p>
+        <p><a href="mailto:ukrainka@ukr.net">ukrainka@ukr.net</a></p>
+      </div>
+      <div>
+        <h4>Соцмережі</h4>
+        <div class="social-links">
+          <a href="#" class="social-linkedin">LinkedIn</a>
+          <a href="#" class="social-facebook">Facebook</a>
+          <a href="#" class="social-instagram">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ТОВ Швейна фабрика "Українка". Всі права захищені.</p>
+    </div>
+  </footer>
+</body>
+</html>

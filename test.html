@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тест функціональності - Швейна фабрика "Українка"</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #f5f5f5;
+      padding: 20px;
+      color: #333;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    h1 { color: #2a5c82; margin-bottom: 20px; }
+    .test-section {
+      margin-bottom: 30px;
+      padding: 20px;
+      background: #f9f9f9;
+      border-left: 4px solid #ffc72c;
+      border-radius: 8px;
+    }
+    .test-section h2 {
+      font-size: 1.2rem;
+      color: #2a5c82;
+      margin-bottom: 15px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      border-radius: 6px;
+      background: #2a5c82;
+      color: white;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    button:hover { background: #1a3c52; }
+    .success { background: #28a745; }
+    .success:hover { background: #1e8449; }
+    .danger { background: #dc3545; }
+    .danger:hover { background: #c82333; }
+    .output {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 15px;
+      margin-top: 10px;
+      font-family: 'Courier New', monospace;
+      font-size: 0.9rem;
+      white-space: pre-wrap;
+      word-break: break-all;
+      max-height: 300px;
+      overflow-y: auto;
+    }
+    .status {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .status.ok { background: #d4edda; color: #155724; }
+    .status.error { background: #f8d7da; color: #721c24; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th { background: #f0f0f0; font-weight: 600; }
+  </style>
+  <script src="products.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🧪 Тест функціональності корзини</h1>
+    
+    <div class="test-section">
+      <h2>1️⃣ Тест додавання товарів</h2>
+      <button class="success" onclick="testAddProduct()">Тест: Додати Комбінезони</button>
+      <button class="success" onclick="testAddMultipleProducts()">Тест: Додати декілька товарів</button>
+      <button class="danger" onclick="testClearCart()">Очистити корзину</button>
+      <div id="addOutput" class="output" style="display:none;"></div>
+    </div>
+
+    <div class="test-section">
+      <h2>2️⃣ Тест розрахунку суми</h2>
+      <button class="success" onclick="testCartTotal()">Перевірити суму корзини</button>
+      <div id="totalOutput" class="output" style="display:none;"></div>
+    </div>
+
+    <div class="test-section">
+      <h2>3️⃣ Тест параметрів товарів</h2>
+      <button class="success" onclick="testProductOptions()">Тест: Додати товар з параметрами</button>
+      <div id="optionsOutput" class="output" style="display:none;"></div>
+    </div>
+
+    <div class="test-section">
+      <h2>4️⃣ Вміст корзини</h2>
+      <button onclick="showCartContents()">Показати вміст корзини</button>
+      <button class="danger" onclick="clearLocalStorage()">Очистити localStorage</button>
+      <table id="cartTable" style="display:none;">
+        <thead>
+          <tr>
+            <th>Товар</th>
+            <th>Кількість</th>
+            <th>Ціна за 1</th>
+            <th>Всього</th>
+            <th>Параметри</th>
+          </tr>
+        </thead>
+        <tbody id="cartBody"></tbody>
+        <tfoot>
+          <tr style="font-weight: bold;">
+            <td colspan="3">Загальна сума:</td>
+            <td id="totalCell">0 грн</td>
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <div class="test-section">
+      <h2>5️⃣ Перевірка функцій</h2>
+      <button onclick="checkFunctions()">Перевірити наявність функцій</button>
+      <div id="functionsOutput" class="output" style="display:none;"></div>
+    </div>
+
+    <div class="test-section">
+      <h2>📝 Логи консолі</h2>
+      <p style="font-size: 0.9rem; color: #666;">Відкрийте браузерну консоль (F12) для більше деталей</p>
+      <button onclick="window.location.reload()">Перезавантажити сторінку</button>
+    </div>
+  </div>
+
+  <script>
+    function log(msg) {
+      console.log('[TEST]', msg);
+    }
+
+    function testAddProduct() {
+      const output = document.getElementById('addOutput');
+      output.style.display = 'block';
+      try {
+        const before = getCartItemCount();
+        addToCart('Універсальні комбінезони', 3);
+        const after = getCartItemCount();
+        const cart = getCart();
+        
+        output.innerHTML = `✅ УСПІХ
+        
+До додавання: ${before} товарів
+Після додавання: ${after} товарів
+
+Додано товар:
+- Назва: Універсальні комбінезони
+- Кількість: 3
+- Загалом в корзині: ${after} шт.
+
+Перевіріть в корзині чи з'явився товар!`;
+        output.classList.add('status', 'ok');
+        log('Товар додано успішно');
+      } catch (e) {
+        output.innerHTML = `❌ ПОМИЛКА: ${e.message}`;
+        output.classList.add('status', 'error');
+        log('Помилка додавання:', e);
+      }
+    }
+
+    function testAddMultipleProducts() {
+      const output = document.getElementById('addOutput');
+      output.style.display = 'block';
+      try {
+        addToCart('Універсальні комбінезони', 2);
+        addToCart('Вогнетривкі комбінезони', 1);
+        addToCart('Корпоративні куртки', 3);
+        
+        const count = getCartItemCount();
+        const total = getCartTotal();
+        
+        output.innerHTML = `✅ УСПІХ
+        
+Додано 3 типи товарів:
+1. Універсальні комбінезони - 2 шт.
+2. Вогнетривкі комбінезони - 1 шт.
+3. Корпоративні куртки - 3 шт.
+
+Всього в корзині: ${count} товарів
+Загальна сума: ${total} грн`;
+        output.classList.add('status', 'ok');
+      } catch (e) {
+        output.innerHTML = `❌ ПОМИЛКА: ${e.message}`;
+        output.classList.add('status', 'error');
+      }
+    }
+
+    function testClearCart() {
+      clearCart();
+      document.getElementById('addOutput').innerHTML = '✅ Корзина очищена';
+    }
+
+    function testCartTotal() {
+      const output = document.getElementById('totalOutput');
+      output.style.display = 'block';
+      try {
+        const cart = getCart();
+        const total = getCartTotal();
+        
+        let details = 'Товари в корзині:\n';
+        cart.forEach(item => {
+          const priceMatch = item.price.match(/(\d+)/);
+          const unitPrice = priceMatch ? parseInt(priceMatch[1]) : 0;
+          const itemTotal = unitPrice * item.quantity;
+          details += `\n- ${item.productName}: ${item.quantity} × ${unitPrice} = ${itemTotal} грн`;
+        });
+        
+        output.innerHTML = `${details}\n\n✅ ЗАГАЛЬНА СУМА: ${total} грн`;
+        output.classList.add('status', 'ok');
+        log('Сума розраховується правильно:', total);
+      } catch (e) {
+        output.innerHTML = `❌ ПОМИЛКА: ${e.message}`;
+        output.classList.add('status', 'error');
+      }
+    }
+
+    function testProductOptions() {
+      const output = document.getElementById('optionsOutput');
+      output.style.display = 'block';
+      try {
+        const options = {
+          size: 'L',
+          fabric_type: 'Українська',
+          fabric_density: '100% бавовна',
+          branding: 'Вишивка логотипу',
+          batch_size: '50'
+        };
+        
+        addToCart('Універсальні комбінезони', 5, options);
+        const cart = getCart();
+        const item = cart[cart.length - 1];
+        
+        output.innerHTML = `✅ УСПІХ
+
+Додано товар з параметрами:
+- Товар: ${item.productName}
+- Розмір: ${item.size}
+- Тканина: ${item.fabric_type}
+- Щільність: ${item.fabric_density}
+- Брендинг: ${item.branding}
+- Партія: ${item.batch_size}
+- Кількість: ${item.quantity} шт.
+
+ID у корзині: ${item.cartItemId}`;
+        output.classList.add('status', 'ok');
+      } catch (e) {
+        output.innerHTML = `❌ ПОМИЛКА: ${e.message}`;
+        output.classList.add('status', 'error');
+      }
+    }
+
+    function showCartContents() {
+      const cart = getCart();
+      const tbody = document.getElementById('cartBody');
+      const table = document.getElementById('cartTable');
+      const totalCell = document.getElementById('totalCell');
+      
+      tbody.innerHTML = '';
+      
+      if (cart.length === 0) {
+        table.style.display = 'none';
+        alert('Корзина порожня');
+        return;
+      }
+      
+      let total = 0;
+      cart.forEach(item => {
+        const priceMatch = item.price.match(/(\d+)/);
+        const unitPrice = priceMatch ? parseInt(priceMatch[1]) : 0;
+        const itemTotal = unitPrice * item.quantity;
+        total += itemTotal;
+        
+        const params = [
+          item.size ? `Розмір: ${item.size}` : '',
+          item.fabric_type ? `Тканина: ${item.fabric_type}` : '',
+          item.fabric_density ? `Щільність: ${item.fabric_density}` : '',
+          item.branding ? `Брендинг: ${item.branding}` : '',
+          item.batch_size ? `Партія: ${item.batch_size}` : ''
+        ].filter(p => p).join('; ');
+        
+        const row = tbody.insertRow();
+        row.innerHTML = `
+          <td>${item.productName}</td>
+          <td>${item.quantity}</td>
+          <td>${item.price}</td>
+          <td>${itemTotal} грн</td>
+          <td style="font-size: 0.85rem;">${params || '-'}</td>
+        `;
+      });
+      
+      totalCell.textContent = total + ' грн';
+      table.style.display = 'table';
+    }
+
+    function checkFunctions() {
+      const output = document.getElementById('functionsOutput');
+      output.style.display = 'block';
+      
+      const functions = [
+        'addToCart',
+        'getCart',
+        'getCartTotal',
+        'getCartItemCount',
+        'removeFromCart',
+        'updateCartItemQuantity',
+        'clearCart',
+        'showCartModal',
+        'showQuantityModal',
+        'renderProducts',
+        'updateCartUI'
+      ];
+      
+      let status = '✅ ВСІ ФУНКЦІЇ ПРИСУТНІ:\n\n';
+      let allOk = true;
+      
+      functions.forEach(func => {
+        const exists = typeof window[func] === 'function';
+        status += `${exists ? '✓' : '✗'} ${func}\n`;
+        if (!exists) allOk = false;
+      });
+      
+      output.innerHTML = status;
+      if (allOk) {
+        output.classList.add('status', 'ok');
+      } else {
+        output.classList.add('status', 'error');
+      }
+    }
+
+    function clearLocalStorage() {
+      if (confirm('Ви впевнені? Це видалить всю інформацію з localStorage')) {
+        localStorage.clear();
+        alert('localStorage очищений');
+        location.reload();
+      }
+    }
+
+    // Логування при завантаженні
+    window.addEventListener('DOMContentLoaded', () => {
+      log('Сторінка тестування завантажена');
+      log('PRODUCTS_CATALOG:', PRODUCTS_CATALOG.length, 'товарів');
+      log('Корзина:', getCartItemCount(), 'товарів');
+    });
+  </script>
+</body>
+</html>

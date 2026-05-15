@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ТОВ Швейна фабрика "Українка" | Каталог</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="products.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="img/logotip.png" alt="Логотип Українка" class="brand-logo">Швейна фабрика "Українка"</a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <a href="index.html">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="catalog.html" class="active">Каталог</a>
+        <a href="about.html">Про нас</a>
+        <a href="contacts.html">Контакти</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-btn" onclick="showCartModal()" title="Кошик">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-count">0</span>
+        </button>
+        <a class="nav-cta" href="contacts.html">Замовити дзвінок</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero light-hero" style="background-image: url('https://images.unsplash.com/photo-1495106245175-8a0b901072cf?auto=format&fit=crop&w=1400&q=80');">
+      <div class="hero-overlay soft-overlay"></div>
+      <div class="container hero-content">
+        <div class="page-title-card">
+          <img src="img/logotip.png" alt="Сторінка Каталог" class="page-title-photo">
+          <div>
+            <p class="breadcrumb"><a href="index.html">Головна</a> / Каталог</p>
+            <h2>Каталог</h2>
+          </div>
+        </div>
+        <p class="eyebrow">Каталог продукції</p>
+        <h1>Робочий одяг, медичні халати та професійне взуття</h1>
+        <p>Повний спектр спеціалізованого одягу для охорони праці, медицини, будівництва, логістики та промислових підприємств.</p>
+      </div>
+    </section>
+
+    <section class="section-block light-block">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-card" data-animate="fade-in-up">
+            <div class="feature-icon">📋</div>
+            <h3>Нанесення логотипу</h3>
+            <p>Нанесення логотипу підприємства методом вишивки за бажанням замовника. Професійний вид та довговічність.</p>
+          </div>
+          <div class="feature-card" data-animate="fade-in-up">
+            <div class="feature-icon">📏</div>
+            <h3>Нестандартні розміри</h3>
+            <p>Приймаємо замовлення на пошив для людей з нестандартними розмірами. Індивідуальний пошив під вас.</p>
+          </div>
+          <div class="feature-card" data-animate="fade-in-up">
+            <div class="feature-icon">🧵</div>
+            <h3>Вибір тканин</h3>
+            <p>Українські та імпортні тканини. Вогнетривкі матеріали, ЗВЗ та спеціалізовані медичні тканини.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Матеріали та властивості</p>
+          <h2>Вибір тканин для всіх потреб</h2>
+        </div>
+        <div class="fabrics-grid">
+          <div class="fabric-card" data-animate="fade-in-up">
+            <h3>🇺🇦 Українські тканини</h3>
+            <p>Якісні вітчизняні матеріали, які підтримують місцевого виробника та забезпечують надійність.</p>
+          </div>
+          <div class="fabric-card" data-animate="fade-in-up">
+            <h3>🌍 Імпортні тканини</h3>
+            <p>Сучасні європейські та азійські матеріали з новітніми технологіями та дизайном.</p>
+          </div>
+          <div class="fabric-card" data-animate="fade-in-up">
+            <h3>🔥 Вогнетривкі (EN 11611)</h3>
+            <p>Матеріали для роботи в умовах високої температури та вогню. Максимальний захист.</p>
+          </div>
+          <div class="fabric-card" data-animate="fade-in-up">
+            <h3>🛡️ ЗВЗ - Захист від забруднень</h3>
+            <p>Матеріали з захистом від технічних забруднень, олій, хімікатів та механічних ушкоджень.</p>
+          </div>
+          <div class="fabric-card" data-animate="fade-in-up">
+            <h3>🔐 Спеціалізовані медичні</h3>
+            <p>Гіпоалергенні, антимікробні тканини для медичного персоналу та лабораторій.</p>
+          </div>
+          <div class="fabric-card" data-animate="fade-in-up">
+            <h3>🔒 Для служб безпеки</h3>
+            <p>Міцні матеріали з підвищеною зносостійкістю для служб охорони та правоохоронців.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="catalog-controls">
+          <div class="search-wrapper">
+            <input type="text" id="productSearch" class="search-input" placeholder="Пошук за назвою товару..." autocomplete="off">
+            <span class="search-icon">🔍</span>
+          </div>
+          
+          <div class="filters-wrapper">
+            <details class="filter-group-detail">
+              <summary class="filter-summary">� Фільтри</summary>
+              <div class="filter-options">
+                <label class="filter-option">
+                  <input type="checkbox" class="category-filter" value="all" checked> Усі категорії
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="category-filter" value="Комбінезони"> Комбінезони
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="category-filter" value="Куртки"> Куртки
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="category-filter" value="Халати"> Халати
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="category-filter" value="Футболки"> Футболки
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="category-filter" value="Рукавички"> Рукавички
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="category-filter" value="Окуляри"> Окуляри
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="category-filter" value="Взуття"> Взуття
+                </label>
+              </div>
+            </details>
+
+            <details class="filter-group-detail">
+              <summary class="filter-summary">🧵 Тип тканини</summary>
+              <div class="filter-options">
+                <label class="filter-option">
+                  <input type="checkbox" class="fabric-filter" value="all" checked> Усі типи
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="fabric-filter" value="Українська"> Українська
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="fabric-filter" value="Імпортна"> Імпортна
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="fabric-filter" value="Вогнетривка"> Вогнетривка
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="fabric-filter" value="ЗВЗ"> ЗВЗ захист
+                </label>
+              </div>
+            </details>
+
+            <details class="filter-group-detail">
+              <summary class="filter-summary">✨ Особливості</summary>
+              <div class="filter-options">
+                <label class="filter-option">
+                  <input type="checkbox" class="feature-filter" value="Вишивка логотипу"> Вишивка логотипу
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="feature-filter" value="Нестандартні розміри"> Нестандартні розміри
+                </label>
+              </div>
+            </details>
+
+            <button id="clearFilters" class="btn btn-outline">Очистити фільтри</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="catalog-header">
+          <h2>Товари у каталозі</h2>
+          <p id="resultsCount" class="results-count">Показано всі товари</p>
+        </div>
+
+        <div class="catalog-grid" id="productsContainer">
+          <!-- Товары будут загружены через JavaScript -->
+          <article class="product-card" data-category="Комбінезони" data-fabric="Вогнетривка" data-features="Вишивка логотипу" data-name="Вогнетривкі комбінезони" data-animate="fade-in-up">
+              <img src="https://poshivgr.com.ua/image/cache/catalog/hudisviteratolstovki/954-800x800.jpg" alt="Вогнетривкі комбінезони" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Комбінезони</span>
+              <h3>Вогнетривкі комбінезони</h3>
+              <p class="description">Спеціалізовані комбінезони з вогнетривкої тканини для роботи зварювачів, металургів та працівників гарячих цехів.</p>
+              <p class="price">Від 750 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Вогнетривкі комбінезони">Додати до кошика</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Куртки" data-fabric="Імпортна" data-features="Вишивка логотипу" data-name="Корпоративні куртки" data-animate="fade-in-up">
+              <img src="https://olimpeks.com.ua/image/cache/webp/catalog/1zima/2025.09.04%2012-26-24-600x600.webp" alt="Корпоративні куртки" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Куртки</span>
+              <h3>Корпоративні куртки</h3>
+              <p class="description">Теплі куртки та жилети з синтетичної тканини. Вітрозахист, вологозахист, зручні кишені для брендування логотипу.</p>
+              <p class="price">Від 580 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Корпоративні куртки">Додати до кошика</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Куртки" data-fabric="ЗВЗ" data-features="Вишивка логотипу,Нестандартні розміри" data-name="Куртки з захистом ЗВЗ" data-animate="fade-in-up">
+              <img src="https://e-poshiv.com/image/cache/webp/catalog/products/robochyy-odyag/%20kostymy/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202024-04-29%20132424-600x600.webp" alt="Куртки з захистом ЗВЗ" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Куртки</span>
+              <h3>Куртки з захистом ЗВЗ</h3>
+              <p class="description">Куртки з матеріалу, що захищає від хімічних забруднень, олій та механічних ушкоджень. Для хімічних виробництв та логістики.</p>
+              <p class="price">Від 620 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Куртки з захистом ЗВЗ">Додати до кошика</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Халати" data-fabric="Медична" data-features="Вишивка логотипу,Нестандартні розміри" data-name="Медичні халати білі" data-animate="fade-in-up">
+              <img src="img/halwh.png" alt="Медичні халати білі" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Халати</span>
+              <h3>Медичні халати білі</h3>
+              <p class="description">Традиційні медичні халати білого кольору для лікарів, медсестер та лабораторного персоналу. Гіпоалергенна тканина.</p>
+              <p class="price">Від 350 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Медичні халати білі">Додати до кошика</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Взуття" data-fabric="Імпортна" data-features="Нестандартні розміри" data-name="Професійне взуття" data-animate="fade-in-up">
+              <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80" alt="Професійне взуття" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Взуття</span>
+              <h3>Професійне взуття</h3>
+              <p class="description">Спеціалізоване робоче взуття з захистом від ударів, проколів та ковзання. Різні розміри та типи.</p>
+              <p class="price">Від 850 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Професійне взуття">Додати до кошика</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Халати" data-fabric="Медична" data-features="Нестандартні розміри" data-name="Медичні халати кольорові" data-animate="fade-in-up">
+              <img src="img/hajgr.png" alt="Медичні халати кольорові" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Халати</span>
+              <h3>Медичні халати кольорові</h3>
+              <p class="description">Сучасні медичні халати в різних кольорах для медичних установ. Антимікробна обробка, легкий в пранні та сушці.</p>
+              <p class="price">Від 380 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Медичні халати кольорові">Додати до кошика</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Халати" data-fabric="Українська" data-features="Вишивка логотипу" data-name="Халати для служб обслуговування" data-animate="fade-in-up">
+              <img src="img/halgr.png" alt="Халати для служб обслуговування" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Халати</span>
+              <h3>Халати для служб обслуговування</h3>
+              <p class="description">Практичні халати для персоналу готелів, ресторанів, салонів краси та побутового обслуговування.</p>
+              <p class="price">Від 320 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Халати для служб обслуговування">Додати до кошика</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Футболки" data-fabric="Українська" data-features="Вишивка логотипу" data-name="Брендовані футболки та кепки" data-animate="fade-in-up">
+              <img src="img/kpk.png" alt="Брендовані футболки та кепки" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Футболки</span>
+              <h3>Брендовані футболки та кепки</h3>
+              <p class="description">Комплекти для промоутерів та торгових представників. Економічна в виробництві та комфортна в носінні.</p>
+              <p class="price">Від 200 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Брендовані футболки та кепки">Додати до кошика</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Рукавички" data-fabric="Імпортна" data-features="" data-name="Рукавички захисні" data-animate="fade-in-up">
+              <img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=800&q=80" alt="Рукавички захисні" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Рукавички</span>
+              <h3>Рукавички захисні</h3>
+              <p class="description">Міцні захисні рукавички для роботи з інструментами та матеріалами. Різні розміри та рівні захисту.</p>
+              <p class="price">Від 45 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Рукавички захисні">Додати до кошика</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Окуляри" data-fabric="Імпортна" data-features="" data-name="Захисні окуляри" data-animate="fade-in-up">
+              <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=800&q=80" alt="Захисні окуляри" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Окуляри</span>
+              <h3>Захисні окуляри</h3>
+              <p class="description">Професійні окуляри для захисту очей від пилу, іскор та шкідливих випромінювань.</p>
+              <p class="price">Від 120 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Захисні окуляри">Додати до кошика</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block light-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Прайс-лист</p>
+          <h2>Базові ціни на продукцію</h2>
+        </div>
+        <div class="price-table-wrapper">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>Категорія товару</th>
+                <th>Тип</th>
+                <th>Базова ціна (1 шт.)</th>
+                <th>Від 10 шт.</th>
+                <th>Від 50 шт.</th>
+                <th>Примітки</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Комбінезони</td>
+                <td>Універсальні</td>
+                <td>450 грн</td>
+                <td>420 грн</td>
+                <td>390 грн</td>
+                <td>Українська тканина</td>
+              </tr>
+              <tr>
+                <td>Комбінезони</td>
+                <td>Вогнетривкі</td>
+                <td>750 грн</td>
+                <td>700 грн</td>
+                <td>650 грн</td>
+                <td>EN 11611</td>
+              </tr>
+              <tr>
+                <td>Куртки</td>
+                <td>Корпоративні</td>
+                <td>580 грн</td>
+                <td>540 грн</td>
+                <td>500 грн</td>
+                <td>Імпортна тканина</td>
+              </tr>
+              <tr>
+                <td>Куртки</td>
+                <td>ЗВЗ захист</td>
+                <td>620 грн</td>
+                <td>580 грн</td>
+                <td>540 грн</td>
+                <td>Защита від забруднень</td>
+              </tr>
+              <tr>
+                <td>Халати</td>
+                <td>Медичні</td>
+                <td>350 грн</td>
+                <td>330 грн</td>
+                <td>300 грн</td>
+                <td>Гіпоалергенна тканина</td>
+              </tr>
+              <tr>
+                <td>Халати</td>
+                <td>Для послуг</td>
+                <td>320 грн</td>
+                <td>300 грн</td>
+                <td>280 грн</td>
+                <td>Різні кольори</td>
+              </tr>
+              <tr>
+                <td>Футболки/Кепки</td>
+                <td>Брендовані</td>
+                <td>200 грн</td>
+                <td>180 грн</td>
+                <td>160 грн</td>
+                <td>Комплект</td>
+              </tr>
+              <tr>
+                <td>Футболки/Кепки</td>
+                <td>Premium</td>
+                <td>280 грн</td>
+                <td>260 грн</td>
+                <td>240 грн</td>
+                <td>Імпортна якість</td>
+              </tr>
+              <tr>
+                <td>Взуття</td>
+                <td>Робоче (защита)</td>
+                <td>890 грн</td>
+                <td>850 грн</td>
+                <td>800 грн</td>
+                <td>З металевим носком</td>
+              </tr>
+              <tr>
+                <td>Взуття</td>
+                <td>Легке</td>
+                <td>650 грн</td>
+                <td>620 грн</td>
+                <td>580 грн</td>
+                <td>Профільне</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">* Ціни вказані без урахування вишивки логотипу. При замовленні більше 100 шт. може надаватися додатковий дисконт.</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="branding-info">
+          <div class="branding-item" data-animate="fade-in-up">
+            <h3>🖥️ Вишивка логотипу</h3>
+            <p><strong>Нанесення логотипу підприємства методом вишивки за бажанням замовника.</strong></p>
+            <p>Вишивка гарантує максимальну довговічність та професійний вид вашого брендингу. Логотип залишатиметься яскравим навіть після багатьох прань.</p>
+            <p><strong>Вартість:</strong> від 50 грн за позицію (залежно від складності дизайну)</p>
+          </div>
+          <div class="branding-item" data-animate="fade-in-up">
+            <h3>🎨 Прямий друк на тканині</h3>
+            <p><strong>Альтернатива вишивці - прямий друк вашого логотипу на одяг.</strong></p>
+            <p>Ідеально для багатокольорових та складних дизайнів. Забезпечує яскраві барви та деталізацію.</p>
+            <p><strong>Вартість:</strong> від 80 грн за позицію (залежно від розміру та кольорів)</p>
+          </div>
+          <div class="branding-item" data-animate="fade-in-up">
+            <h3>🏷️ Нашивки та патчі</h3>
+            <p><strong>Нашивка вашого логотипу на полотні або гумі.</strong></p>
+            <p>Дорогий та стильний варіант брендування. Часто використовується для премиум-линеїк одягу.</p>
+            <p><strong>Вартість:</strong> від 100 грн за позицію</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block accent-block">
+      <div class="container custom-size-banner">
+        <h2>📏 Нестандартні розміри?</h2>
+        <p>Приймаємо замовлення на пошив для людей з нестандартними розмірами</p>
+        <p class="banner-details">Низька людина, високорослий, з особливостями фігури? Без проблем! Ми виконуємо індивідуальний пошив під ваші параметри. Контактуйте з менеджером для обговорення специфіки та вартості.</p>
+        <a href="contacts.html" class="btn btn-primary">Замовити консультацію</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="successModal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="document.getElementById('successModal').classList.remove('active')">×</button>
+      <h2>✓ Замовлення прийнято!</h2>
+      <p>Дякуємо за ваше замовлення. Наш менеджер зв'яжеться з вами найближчим часом для уточнення деталей щодо тканин, брендування та розмірів.</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>ТОВ Швейна фабрика "Українка"</h3>
+        <p>Сучасне виробництво корпоративного спецодягу з повним циклом, розташоване в Кременчуці.</p>
+      </div>
+      <div>
+        <h4>Швидкі посилання</h4>
+        <a href="index.html">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="about.html">Про нас</a>
+      </div>
+      <div>
+        <h4>Контакти</h4>
+        <p>Кременчук, Україна</p>
+        <p><a href="tel:+380675313999">+38 067 531 3999</a></p>
+        <p><a href="mailto:sales@progress-tex.ua">sales@progress-tex.ua</a></p>
+      </div>
+      <div>
+        <h4>Соцмережі</h4>
+        <div class="social-links">
+          <a href="#">LinkedIn</a>
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ТОВ Швейна фабрика "Українка". Всі права захищені.</p>
+    </div>
+  </footer>
+
+  <script src="catalog.js"></script>
+</body>
+</html>

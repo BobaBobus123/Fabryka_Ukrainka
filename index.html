@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ТОВ Швейна фабрика "Українка" | Головна</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="img/logotip.png" alt="Логотип Українка" class="brand-logo">Швейна фабрика "Українка"</a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <a href="index.html" class="active">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">Про нас</a>
+        <a href="contacts.html">Контакти</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-btn" onclick="showCartModal()" title="Кошик">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-count">0</span>
+        </button>
+        <a class="nav-cta" href="contacts.html">Замовити дзвінок</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: url('img/fon2.jpg');">
+    <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Виготовлення робочого одягу з 2005 року</p>
+        <h1>Сучасні корпоративні спецодяг та професійне взуття для бізнесу</h1>
+        <p>Швейна фабрика "Українка" створює комфортний, надійний та брендований робочий одяг для підприємств у Кременчуці та за кордоном.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="contacts.html">Отримати консультацію</a>
+          <a class="btn btn-secondary" href="catalog.html">Переглянути каталог</a>
+        </div>
+        <div class="hero-image-card" data-animate="fade-in-up">
+          <img src="https://alfatex.com.ua/image/catalog/poshittya/Poshivspecodezhdynazakaz5.jpg" alt="Пошиття спецодягу">
+          <p>Контроль якості на кожному етапі: від підбору тканини до готових фірмових комплектів.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Наші послуги</p>
+          <h2>Що ми пропонуємо українським та міжнародним клієнтам</h2>
+        </div>
+        <div class="services-overview-grid">
+          <article class="service-card" data-animate="fade-in-up">
+            <h3>Масове виробництво</h3>
+            <p>Крупносерійні замовлення з високою швидкістю та стабільною якістю для великих клієнтів.</p>
+          </article>
+          <article class="service-card" data-animate="fade-in-up">
+            <h3>Брендові комплекти</h3>
+            <p>Єдиний стиль одягу, кепок та взуття для корпоративних команд та промоакцій.</p>
+          </article>
+          <article class="service-card" data-animate="fade-in-up">
+            <h3>Персоналізація</h3>
+            <p>Нанесення логотипів, вишивка, кольорові вставки та додаткові захисні елементи.</p>
+          </article>
+          <article class="service-card" data-animate="fade-in-up">
+            <h3>Сервіс постачання</h3>
+            <p>Робоче взуття під замовлення у комплекті з одягом для повноцінного робочого набору.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Наш асортимент</p>
+          <h2>Комфортний робочий одяг та обов'язкові аксесуари для вашої команди</h2>
+        </div>
+        <div class="product-highlight-grid">
+          <article class="highlight-card" data-animate="fade-in-up">
+            <h3>Костюми та комбінезони</h3>
+            <p>Міцні комбінезони та спецодяг, що витримують інтенсивну експлуатацію на виробництві.</p>
+          </article>
+          <article class="highlight-card" data-animate="fade-in-up">
+            <h3>Куртки та худі</h3>
+            <p>Теплі куртки, худі та верхній одяг для працівників логістики, сервісу та будівництва.</p>
+          </article>
+          <article class="highlight-card" data-animate="fade-in-up">
+            <h3>Футболки та кепки</h3>
+            <p>Фірмові футболки, поло та головні убори для промоакцій та корпоративного стилю.</p>
+          </article>
+          <article class="highlight-card" data-animate="fade-in-up">
+            <h3>Підбір взуття</h3>
+            <p>Замовляйте професійне взуття одночасно з робочим одягом — ми допоможемо зібрати повний комплект.</p>
+          </article>
+          <article class="highlight-card" data-animate="fade-in-up">
+            <h3>Захисні рукавички</h3>
+            <p>Міцні та зручні рукавички для захисту рук при роботі з інструментами та матеріалами.</p>
+          </article>
+          <article class="highlight-card" data-animate="fade-in-up">
+            <h3>Захисні окуляри</h3>
+            <p>Професійні окуляри для захисту очей від пилу, іскор та шкідливих випромінювань.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block light-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Переваги співпраці</p>
+          <h2>Чому клієнти обирають Українку</h2>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card" data-animate="fade-in-up">
+            <div class="benefit-icon"><span>01</span></div>
+            <h3>Повний цикл виробництва</h3>
+            <p>Від ескізу до готової партії — пошиття, фінішна обробка, упаковка та комплектація.</p>
+          </article>
+          <article class="benefit-card" data-animate="fade-in-up">
+            <div class="benefit-icon"><span>02</span></div>
+            <h3>Досвід з 2005 року</h3>
+            <p>Ми пройшли шлях від невеликої майстерні до високотехнологічного підприємства в Кременчуці.</p>
+          </article>
+          <article class="benefit-card" data-animate="fade-in-up">
+            <div class="benefit-icon"><span>03</span></div>
+            <h3>Індивідуальний підхід</h3>
+            <p>Детальні консультації, підбір тканин та брендингу для кожного корпоративного замовника.</p>
+          </article>
+          <article class="benefit-card" data-animate="fade-in-up">
+            <div class="benefit-icon"><span>04</span></div>
+            <h3>Підбір взуття</h3>
+            <p>Замовляйте професійне взуття одночасно з робочим одягом — ми допоможемо зібрати повний комплект.</p>
+          </article>
+          <article class="benefit-card" data-animate="fade-in-up">
+            <div class="benefit-icon"><span>05</span></div>
+            <h3>Якість та безпека</h3>
+            <p>Використання сертифікованих матеріалів та дотримання стандартів безпеки для всіх видів спецодягу.</p>
+          </article>
+          <article class="benefit-card" data-animate="fade-in-up">
+            <div class="benefit-icon"><span>06</span></div>
+            <h3>Швидкі терміни</h3>
+            <p>Оперативне виготовлення та доставка замовлень з можливістю експрес-виконання для термінових потреб.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header section-header-with-action">
+          <div>
+            <p class="eyebrow">Каталог товарів</p>
+            <h2>Популярні позиції</h2>
+          </div>
+          <a href="catalog.html" class="btn btn-secondary">Перейти до каталогу</a>
+        </div>
+        <div class="catalog-grid" id="productsContainer">
+          <!-- Популярні позиції будуть завантажені через JavaScript -->
+          <article class="product-card" data-category="Комбінезони" data-business="Робочий одяг" data-fabric="Українська" data-features="Вишивка логотипу,Нестандартні розміри" data-name="Універсальні комбінезони" data-animate="fade-in-up">
+              <img src="img/unkomb.png" alt="Універсальні комбінезони" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Комбінезони</span>
+              <h3>Універсальні комбінезони</h3>
+              <p class="description">Практичні комбінезони для виробничих цехів, будівництва та ремонтних бригад.</p>
+              <p class="price">Від 450 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Універсальні комбінезони">Замовити</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Куртки" data-business="Робочий одяг" data-fabric="Імпортна" data-features="Вишивка логотипу" data-name="Корпоративні куртки" data-animate="fade-in-up">
+              <img src="img/korpkurt.png" alt="Корпоративні куртки" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Куртки</span>
+              <h3>Корпоративні куртки</h3>
+              <p class="description">Теплі куртки з брендовою можливістю вишивки логотипу.</p>
+              <p class="price">Від 580 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Корпоративні куртки">Замовити</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Халати" data-business="Медичний" data-fabric="Медична" data-features="Вишивка логотипу,Нестандартні розміри" data-name="Медичні халати білі" data-animate="fade-in-up">
+              <img src="img/halwh.png" alt="Медичні халати білі" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Халати</span>
+              <h3>Медичні халати білі</h3>
+              <p class="description">Медичні халати для лікарів, медсестер та лабораторного персоналу.</p>
+              <p class="price">Від 350 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Медичні халати білі">Замовити</button>
+            </div>
+          </article>
+          <article class="product-card" data-animate="fade-in-up">
+            <button type="button" class="product-image-btn" data-image="img/ohorona.png" data-alt="Жилет охоронця" data-name="Жилет охоронця">
+              <img src="img/ohorona.png" alt="Жилет охоронця" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Куртки</span>
+              <h3>Жилет охоронця</h3>
+              <p class="description">Легкий, міцний жилет для служб охорони з кишенями для рації.</p>
+              <p class="price">Від 720 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Жилет охоронця">Замовити</button>
+            </div>
+          </article>
+          <article class="product-card" data-animate="fade-in-up">
+            <button type="button" class="product-image-btn" data-image="img/heavyboots.png" data-alt="Професійне взуття" data-name="Професійне взуття">
+              <img src="img/heavyboots.png" alt="Професійне взуття" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Взуття</span>
+              <h3>Професійне взуття</h3>
+              <p class="description">Робоче взуття з захистом від ударів, проколів та ковзання.</p>
+              <p class="price">Від 850 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Професійне взуття">Замовити</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="Рукавички" data-business="Робочий одяг" data-fabric="Імпортна" data-features="" data-name="Рукавички захисні" data-animate="fade-in-up">
+            <button type="button" class="product-image-btn" data-image="img/rukavit.png" data-alt="Рукавички захисні" data-name="Рукавички захисні">
+              <img src="img/rukavit.png" alt="Рукавички захисні" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22%3E%3Crect fill=%23f0f0f0 width=%22400%22 height=%22400%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%23666%22 font-size=%2218%22%3E%D0%86%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F%3C/text%3E%3C/svg%3E';">
+            </button>
+            <div class="product-copy">
+              <span class="category-badge">Рукавички</span>
+              <h3>Рукавички захисні</h3>
+              <p class="description">Міцні захисні рукавички для роботи з інструментами та матеріалами.</p>
+              <p class="price">Від 45 грн</p>
+              <button type="button" class="btn btn-secondary order-btn" data-product-name="Рукавички захисні">Замовити</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block order-request">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Замовлення</p>
+          <h2>Оформіть заявку з таблицею розмірів для точного пошиття</h2>
+        </div>
+        <div class="order-grid">
+          <div class="order-form-panel" data-animate="fade-in-up">
+            <div class="order-actions">
+              <a href="catalog.html" class="btn btn-secondary">🛒 Вибрати товари з каталогу</a>
+            </div>
+            <h3>Розширена заявка на виготовлення спецодягу</h3>
+            <p>Заповніть форму, і наш менеджер підбере тканину, розміри та повний комплект відповідно до потреб вашого бізнесу.</p>
+            <form id="order-form" class="contact-form">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="company_name">Назва компанії</label>
+                  <input type="text" id="company_name" name="company_name" placeholder="ТОВ Ваш бізнес">
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="info@ukrainka.ua">
+                </div>
+                <div class="form-group">
+                  <label for="product">Категорія товара</label>
+                  <select id="product" name="product_name" required>
+                    <option value="">-- Оберіть продукт --</option>
+                    <!-- Опции будут заполнены через JavaScript -->
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="size">Розмір</label>
+                  <select id="size" name="size" required>
+                    <option value="">-- Оберіть розмір --</option>
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                    <option value="Індивідуальний">Індивідуальний</option>
+                  </select>
+                </div>
+                <div class="form-group" id="custom-size-group" style="display: none;">
+                  <label for="custom-size">Вкажіть розмір</label>
+                  <input type="text" id="custom-size" name="custom_size" placeholder="Наприклад: 48, L-XL, custom">
+                </div>
+                <div class="form-group">
+                  <label for="quantity">Кількість</label>
+                  <input type="number" id="quantity" name="quantity" min="1" placeholder="Наприклад: 50" required>
+                </div>
+                <div class="form-group">
+                  <label for="name">Контактна особа</label>
+                  <input type="text" id="name" name="client_name" placeholder="Іван Петренко" required>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Телефон</label>
+                  <input type="tel" id="phone" name="phone_number" placeholder="+380XXXXXXXXX" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="notes">Додаткові побажання</label>
+                <textarea id="notes" name="details" placeholder="Наприклад: кольорові вставки, брендований логотип, строк виготовлення"></textarea>
+              </div>
+              <button type="submit" class="submit-btn">Надіслати заявку</button>
+            </form>
+          </div>
+
+          <aside class="order-sidebar" data-animate="fade-in-up">
+            <h3>Таблиці розмірів</h3>
+            <div class="size-table-grid">
+              <div class="size-table-card">
+                <h4>Чоловічі розміри</h4>
+                <table class="size-table">
+                  <thead>
+                    <tr>
+                      <th>Розмір</th>
+                      <th>Груди</th>
+                      <th>Талія</th>
+                      <th>Стегна</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>S</td><td>88–94 см</td><td>74–80 см</td><td>92–98 см</td></tr>
+                    <tr><td>M</td><td>94–100 см</td><td>80–86 см</td><td>98–104 см</td></tr>
+                    <tr><td>L</td><td>100–106 см</td><td>86–92 см</td><td>104–110 см</td></tr>
+                    <tr><td>XL</td><td>106–112 см</td><td>92–98 см</td><td>110–116 см</td></tr>
+                    <tr><td>XXL</td><td>112–118 см</td><td>98–104 см</td><td>116–122 см</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="size-table-card">
+                <h4>Жіночі розміри</h4>
+                <table class="size-table">
+                  <thead>
+                    <tr>
+                      <th>Розмір</th>
+                      <th>Груди</th>
+                      <th>Талія</th>
+                      <th>Стегна</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>XS</td><td>80–86 см</td><td>64–70 см</td><td>88–94 см</td></tr>
+                    <tr><td>S</td><td>86–92 см</td><td>70–76 см</td><td>94–100 см</td></tr>
+                    <tr><td>M</td><td>92–98 см</td><td>76–82 см</td><td>100–106 см</td></tr>
+                    <tr><td>L</td><td>98–104 см</td><td>82–88 см</td><td>106–112 см</td></tr>
+                    <tr><td>XL</td><td>104–110 см</td><td>88–94 см</td><td>112–118 см</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <p>Якщо потрібен індивідуальний розмір або нестандартні виміри, вкажіть це у полі «Додаткові побажання».</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>ТОВ Швейна фабрика "Українка"</h3>
+        <p>Сучасне виробництво корпоративного спецодягу з повним циклом, розташоване в Кременчуці.</p>
+      </div>
+      <div>
+        <h4>Швидкі посилання</h4>
+        <a href="services.html">Послуги</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">Про нас</a>
+      </div>
+      <div>
+        <h4>Контакти</h4>
+        <p>Кременчук, Україна</p>
+        <p><a href="tel:+380503082820">+38 050 308 2820</a></p>
+        <p><a href="mailto:ukrainka@ukr.net">ukrainka@ukr.net</a></p>
+      </div>
+      <div>
+        <h4>Соцмережі</h4>
+        <div class="social-links">
+          <a href="#" class="social-linkedin">LinkedIn</a>
+          <a href="#" class="social-facebook">Facebook</a>
+          <a href="#" class="social-instagram">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ТОВ Швейна фабрика "Українка". Всі права захищені.</p>
+    </div>
+  </footer>
+</body>
+</html>

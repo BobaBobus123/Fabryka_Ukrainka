@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Швейна фабрика "Українка" | Адмін-панель</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <script defer src="admin.js"></script>
+</head>
+<body>
+  <header class="admin-header">
+    <div class="container admin-header-inner">
+      <a class="brand" href="admin.html"><img src="img/logotip.png" alt="Логотип Українка" class="brand-logo">Швейна фабрика "Українка"</a>
+      <span class="panel-label">Адмін-доступ</span>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-panel" id="login-panel">
+      <div class="panel-card">
+        <h1>Вхід адміністратора</h1>
+        <p>Введіть логін і пароль для швидкого доступу до замовлень і статистики.</p>
+        <form id="login-form">
+          <label for="admin-username">Логін</label>
+          <input type="text" id="admin-username" placeholder="admin" required>
+
+          <label for="admin-password">Пароль</label>
+          <input type="password" id="admin-password" placeholder="*******" required>
+
+          <button type="submit" class="btn-primary">Увійти</button>
+          <div id="login-error" class="form-error"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="admin-panel hidden" id="admin-dashboard">
+      <div class="container dashboard-header">
+        <div>
+          <p class="eyebrow">Аналітика замовлень</p>
+          <h1>Дашборд замовлень Швейної фабрики "Українка"</h1>
+          <p class="subtext">Огляд активних запитів, замовлень за сьогодні та повний список заявок з детальною інформацією.</p>
+        </div>
+      </div>
+
+      <div class="dashboard-summary">
+        <article class="summary-card">
+          <h2 id="total-today">0</h2>
+          <p>Замовлень за сьогодні</p>
+        </article>
+        <article class="summary-card">
+          <h2 id="active-requests">0</h2>
+          <p>Активних запитів</p>
+        </article>
+      </div>
+
+      <section class="orders-section">
+        <div class="table-header">
+          <div>
+            <h2>Список замовлень</h2>
+            <p>Імена клієнтів, телефони, продукти, кількість, деталі та дата замовлення.</p>
+          </div>
+          <div class="small-note">
+            Будь ласка, оновлюйте статус після обробки кожного запиту.
+            <button id="reset-orders" class="btn-secondary" style="margin-left: 1rem;">Скинути тестові дані</button>
+            <button id="debug-storage" class="btn-secondary" style="margin-left: 0.5rem;">Діагностика</button>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="orders-table">
+            <thead>
+              <tr>
+                <th><input type="checkbox" id="select-all"></th>
+                <th>Ім'я</th>
+                <th>Компанія</th>
+                <th>Телефон</th>
+                <th>Продукт</th>
+                <th>Розмір</th>
+                <th>Кількість</th>
+                <th>Дата</th>
+                <th>Статус</th>
+                <th>Деталі</th>
+                <th>Дії</th>
+              </tr>
+            </thead>
+            <tbody id="orders-body">
+              <tr><td colspan="11" class="empty-state">Завантаження замовлень...</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bulk-actions">
+          <button id="delete-selected" class="btn-danger" disabled>Видалити вибрані</button>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

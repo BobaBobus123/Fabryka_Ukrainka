@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ТОВ Швейна фабрика "Українка" | Про нас</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="img/logotip.png" alt="Логотип Українка" class="brand-logo">Швейна фабрика "Українка"</a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <a href="index.html">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html" class="active">Про нас</a>
+        <a href="contacts.html">Контакти</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-btn" onclick="showCartModal()" title="Кошик">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-count">0</span>
+        </button>
+        <a class="nav-cta" href="contacts.html">Замовити дзвінок</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero light-hero" style="background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80');">
+      <div class="hero-overlay soft-overlay"></div>
+      <div class="container hero-content">
+        <div class="page-title-card">
+          <img src="img/logotip.png" alt="Сторінка Про нас" class="page-title-photo">
+          <div>
+            <p class="breadcrumb"><a href="index.html">Головна</a> / Про нас</p>
+            <h2>Про нас</h2>
+          </div>
+        </div>
+        <p class="eyebrow">Історія компанії</p>
+        <h1>Від сімейної майстерні 2005 року до сучасного виробника корпоративного одягу</h1>
+        <p>Наша фабрика пройшла шлях трансформації, зберігаючи якість та турботу у виробництві кожного спецодягу.</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow">Наша історія</p>
+          <h2>Бренд, що виріс разом з українською промисловістю</h2>
+          <div class="timeline">
+            <div class="timeline-item" data-animate="fade-in-up" data-delay="0">
+              <div class="timeline-year">2005</div>
+              <div class="timeline-content">
+                <h3>Зарождення та перші кроки</h3>
+                <p>Невелика швейна бригада у Кременчуці почала роботу всього з 3 швейних машин у невеликій гаражній майстерні. Перші замовлення надходили від локальних підприємств та будівельних фірм. Якість та персональний підхід стали ключовими ціностями з перших днів.</p>
+              </div>
+            </div>
+            <div class="timeline-item" data-animate="fade-in-up" data-delay="200">
+              <div class="timeline-year">2008</div>
+              <div class="timeline-content">
+                <h3>Криза та адаптація</h3>
+                <p>Економічна криза 2008 року випробувала молоду компанію. Замість скорочень ми розширили асортимент, почали виготовляти продукцію для нових ринків. Постійна турбота про якість та ціна допомогли залишити клієнтів. Цей період навчив нас стійкості та гнучкості.</p>
+              </div>
+            </div>
+            <div class="timeline-item" data-animate="fade-in-up" data-delay="400">
+              <div class="timeline-year">2010</div>
+              <div class="timeline-content">
+                <h3>Перші успіхи та зростання</h3>
+                <p>Компанія вийшла на стабільний прибуток, збільшила штат до 15 працівників. Почали співпрацю з великими підприємствами Кременчука та області. Ввели систему постійного навчання персоналу та покращення технологій.</p>
+              </div>
+            </div>
+            <div class="timeline-item" data-animate="fade-in-up" data-delay="600">
+              <div class="timeline-year">2014</div>
+              <div class="timeline-content">
+                <h3>Модернізація та технологічний скачок</h3>
+                <p>2014 року компанія інвестувала в сучасне обладнання, автоматизовані швейні комплекси, системи контролю якості. Розширились виробничі площі. Залучили висококваліфікованих технологів. Почали розробляти власні конструкції спецодягу та співпрацювати із закордонними постачальниками взуття.</p>
+              </div>
+            </div>
+            <div class="timeline-item" data-animate="fade-in-up" data-delay="800">
+              <div class="timeline-year">2016</div>
+              <div class="timeline-content">
+                <h3>Експансія на міжнародні ринки</h3>
+                <p>Перші експортні контракти з європейськими партнерами. Розробили лінію екологічно чистого одягу. Отримали сертифікати якості міжнародного рівня. Команда зросла до 50 фахівців.</p>
+              </div>
+            </div>
+            <div class="timeline-item" data-animate="fade-in-up" data-delay="1000">
+              <div class="timeline-year">2020</div>
+              <div class="timeline-content">
+                <h3>Цифрова трансформація</h3>
+                <p>Запустили онлайн-систему замовлень та відстеження. Впровадили автоматизоване планування виробництва. Під час пандемії забезпечували безперебійні поставки для медичних та логістичних компаній.</p>
+              </div>
+            </div>
+            <div class="timeline-item" data-animate="fade-in-up" data-delay="1200">
+              <div class="timeline-year">2026</div>
+              <div class="timeline-content">
+                <h3>Лідер B2B ринку спецодягу та взуття</h3>
+                <p>Сьогодні Швейна фабрика "Українка" — це сучасне українське підприємство з повним циклом виробництва. Ми виготовляємо спецодяг для українських та міжнародних корпоративних клієнтів. Інтегрована система підбору професійного взуття робить нас єдиним комплексним партнером для промислових команд. Цінності якості та довіри залишаються незмінними.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-quote" data-animate="fade-in-up">
+          <p>Ми пишаємося тим, що за 21 рік нашої роботи нашим партнерам завжди можна було довіряти. Від невеликої майстерні до сучасного підприємства — ми зберегли найголовніше: відповідальність та якість у кожному стігу.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block light-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Місія</p>
+          <h2>Створювати безпечний та стильний одяг для кожного працівника</h2>
+        </div>
+        <div class="mission-grid">
+          <article data-animate="fade-in-up">
+            <h3>Підтримка бізнесу</h3>
+            <p>Ми допомагаємо компаніям формувати надійний та професійний корпоративний стиль.</p>
+          </article>
+          <article data-animate="fade-in-up">
+            <h3>Екологічна відповідальність</h3>
+            <p>Прагнемо до максимально ефективного використання матеріалів та зменшення відходів на виробництві.</p>
+          </article>
+          <article data-animate="fade-in-up">
+            <h3>Безпека працівників</h3>
+            <p>Комплектація одягу та взуття відповідає стандартам безпеки для складних умов роботи.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Виробнича лінія</p>
+          <h2>Сучасне обладнання та професіонали в кожному цеху</h2>
+        </div>
+        <div class="photo-grid">
+          <article class="photo-card" data-animate="fade-in-up">
+            <img src="https://vyshivalka.com.ua/image/cache/catalog/product/halo/halo-1506h%20(450x400mm)/HALO-1506H-1000x1000-1000x1000.jpg" alt="Виробнича лінія швейного цеху">
+            <div class="photo-card-content">
+              <h3>Сучасні швейні машини</h3>
+            </div>
+          </article>
+          <article class="photo-card" data-animate="fade-in-up">
+            <img src="https://lihoslavl69.ru/wp-content/uploads/2022/04/20220712_095408.jpg" alt="Контроль якості швейного виробництва">
+            <div class="photo-card-content">
+              <h3>Контроль якості</h3>
+            </div>
+          </article>
+          <article class="photo-card" data-animate="fade-in-up">
+            <img src="img/gotbur.png" alt="Готова продукція на складі">
+            <div class="photo-card-content">
+              <h3>Готова продукція</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>ТОВ Швейна фабрика "Українка"</h3>
+        <p>Сучасне виробництво корпоративного спецодягу з повним циклом, розташоване в Кременчуці.</p>
+      </div>
+      <div>
+        <h4>Швидкі посилання</h4>
+        <a href="index.html">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="catalog.html">Каталог</a>
+      </div>
+      <div>
+        <h4>Контакти</h4>
+        <p>Кременчук, Україна</p>
+        <p><a href="tel:+380503082820">+38 050 308 2820</a></p>
+        <p><a href="mailto:ukrainka@ukr.net">ukrainka@ukr.net</a></p>
+      </div>
+      <div>
+        <h4>Соцмережі</h4>
+        <div class="social-links">
+          <a href="#" class="social-linkedin">LinkedIn</a>
+          <a href="#" class="social-facebook">Facebook</a>
+          <a href="#" class="social-instagram">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ТОВ Швейна фабрика "Українка". Всі права захищені.</p>
+    </div>
+  </footer>
+</body>
+</html>
